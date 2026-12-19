@@ -1,0 +1,13 @@
+{
+  "name": "hassan-group-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hassan Group wedding, events and luxury car services website",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
